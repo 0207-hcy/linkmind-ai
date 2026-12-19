@@ -1,0 +1,65 @@
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+
+# 环境变量（.env.example 必须提交）
+.env
+.env.*
+!.env.example
+
+# 日志
+*.log
+npm-debug.log*
+pnpm-debug.log*
+logs/
+
+# 缓存
+.vite/
+.turbo/
+coverage/
+.cache/
+
+# 编辑器 / 系统
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地产物
+*.local
+tmp/
+
+# 工作区数据（记忆、会话缓存，不入库）
+.workbuddy/
+sandbox-pay-new.html
+
+# 前端视觉自检产物
+.playwright-cli/
+/*.png
+/*.yaml
+
+# 本地数据快照（骨架期单文件存储，不入库）
+apps/server/data/
+
+# 参赛交付包产物（本地生成，按需重新打包）
+_deliverables/
+deliverables/
+# 部署打包目录（含 node_modules 与构建产物，本地生成不入库）
+_deploy/
+.public-tunnel.log
+.public-server.log
+.public-web.log
+.current-url.txt
+.tunnel3.log
+.tunnel3.err
+.public-url.txt
+.public-tunnel.log
+.cloudflare-tunnel.env

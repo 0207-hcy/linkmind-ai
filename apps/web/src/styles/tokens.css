@@ -1,0 +1,76 @@
+:root {
+  /* ============================================================
+     D 版视觉基线：白底、近黑、知信蓝
+     依据《知信AI 界面视觉设计稿 · D版》与 PRD V1.2
+     ============================================================ */
+
+  /* 面：页面浅灰白 / 卡片纯白 */
+  --bg: #f6f6f7;
+  --bg-deep: #ededf0;
+  --surface: #ffffff;
+  --surface-2: #f4f4f6;
+  --surface-3: #eceefb;
+  --line: #eeeef1;
+  --line-strong: #e2e2e7;
+
+  /* 字：近黑为主，次要灰 */
+  --ink: #141416;
+  --ink-2: #3b3b40;
+  --muted: #8b8b91;
+  --muted-2: #a9a9b0;
+
+  /* 主色：知信蓝（仅导航选中、链接、可点文字） */
+  --accent: #4c5ce0;
+  --accent-ink: #3f4dd0;
+  --accent-soft: #e8ebfd;
+  --accent-soft-2: #f1f3fe;
+
+  /* 近黑主按钮 */
+  --btn: #17171b;
+  --btn-hover: #000000;
+  --btn-ink: #ffffff;
+
+  /* 语义色 */
+  --danger: #c8443a;
+  --ok: #3f7a4f;
+
+  /* 事项卡配色（P01–P03） */
+  --c-birthday: #f7d9be;
+  --c-birthday-ink: #7a4a1f;
+  --c-care: #d4e5d5;
+  --c-care-ink: #35543a;
+  --c-work: #b9c7f6;
+  --c-work-ink: #2b3a7a;
+  --c-neutral: #e4e8fb;
+  --c-neutral-ink: #3a48c4;
+
+  /* 生活圈六区（关系地图，降饱和以贴合白底） */
+  --c-family: #c0705f;
+  --c-family-soft: #f6e1dc;
+  --c-friend: #c99552;
+  --c-friend-soft: #f7ead8;
+  --c-classmate: #6f8798;
+  --c-classmate-soft: #e4ecf2;
+  --c-hobby: #6e9080;
+  --c-hobby-soft: #e3efe8;
+  --c-life: #a89672;
+  --c-life-soft: #f0e9da;
+  --c-unsorted: #8c857c;
+  --c-unsorted-soft: #ece8e2;
+
+  --shadow-1: 0 1px 2px rgba(20, 20, 22, 0.035), 0 10px 30px -22px rgba(20, 20, 22, 0.28);
+  --shadow-2: 0 30px 60px -30px rgba(20, 20, 22, 0.3);
+  --shadow-fab: 0 10px 24px -10px rgba(20, 20, 22, 0.55);
+
+  --radius-xl: 26px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+
+  --tab-h: 64px;
+
+  --font-sans: 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system,
+    'Segoe UI', sans-serif;
+  /* D 版标题为无衬线粗体；保留变量名以兼容旧样式 */
+  --font-serif: var(--font-sans);
+}
